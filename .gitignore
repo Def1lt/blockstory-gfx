@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+PostFXBuiltin/Library/
+PostFXBuiltin/Temp/
+PostFXBuiltin/Logs/
+PostFXBuiltin/Build/
+PostFXBuiltin/PlayerBuild/
+PostFXBuiltin/UserSettings/
+.vs/
+.idea/
+*.user
+*.log

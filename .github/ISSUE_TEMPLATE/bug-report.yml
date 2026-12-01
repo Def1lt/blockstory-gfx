@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible problem with BlockStory GFX.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please [check existing reports](https://github.com/Def1lt/blockstory-gfx/issues?q=is%3Aissue%20label%3Abug) first. If you found the same problem, add your details there."
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you saw and what you expected to see.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the location, time of day, and graphics settings if relevant. For an intermittent issue, describe what you were doing when it happened.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod versions
+      placeholder: "Block Story build … / BlockStory GFX Alpha 0.0.1 (plugin 4.29.6)"
+    validations:
+      required: true
+  - type: dropdown
+    id: graphics-api
+    attributes:
+      label: Graphics API
+      options:
+        - Not sure
+        - Direct3D 11
+        - Direct3D 12
+        - Other
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots, or video
+      description: Attach a screenshot for visual bugs or paste the relevant lines from BepInEx/LogOutput.log. For performance issues, include your GPU, resolution, FPS limit, and any benchmark results. Remove personal information before posting.

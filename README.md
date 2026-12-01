@@ -33,3 +33,7 @@ To install your own build, close the game and copy these files into its `BepInEx
 Enable **Debug → Effect Status**. For a local test, stand still and press **F5** to measure effect costs at 60 FPS or **F6** to run uncapped.
 
 In a world with the seed `flat`, press **Ctrl+F6** to prepare the test area. **Shift+F5** runs the 32-part tour at 60 FPS. **Shift+F6** runs it uncapped. **Ctrl+Shift+F6** adds per-effect measurements to the uncapped tour.
+
+## Bug reports
+
+[Report a bug](https://github.com/Def1lt/blockstory-gfx/issues/new?template=bug-report.yml) or [browse reported bugs](https://github.com/Def1lt/blockstory-gfx/issues?q=is%3Aissue%20label%3Abug).
